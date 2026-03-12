@@ -1,0 +1,6 @@
+From gcc:latest
+WORKDIR /app
+Copy program.c .
+RUN gcc program.c -o program
+CMD ["./program"]
+
